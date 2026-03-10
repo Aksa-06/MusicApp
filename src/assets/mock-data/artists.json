@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "The Weeknd",    "bio": "Canadian singer-songwriter Abel Tesfaye, known for his dark R&B sound, falsetto vocals, and cinematic storytelling blending pop, synth-wave, and soul.", "genre": "R&B / Pop",    "followers": "85.2M", "image": "🌙", "country": "Canada" },
+  { "id": 2, "name": "Billie Eilish", "bio": "Grammy-winning Los Angeles artist who redefined pop with whisper-close vocals, dark bedroom aesthetics, and genre-defying production alongside brother Finneas.", "genre": "Alt-Pop",      "followers": "103M",  "image": "🖤", "country": "USA" },
+  { "id": 3, "name": "Drake",         "bio": "Toronto rap icon who merged hip-hop and R&B into a global sound, dominating streaming records with introspective lyricism and melodic hooks.", "genre": "Hip-Hop / R&B","followers": "92.7M", "image": "🦉", "country": "Canada" },
+  { "id": 4, "name": "Dua Lipa",      "bio": "British-Albanian pop powerhouse whose Future Nostalgia era revived disco-funk for a new generation with anthemic hooks and unstoppable energy.", "genre": "Pop / Disco",  "followers": "78.4M", "image": "💃", "country": "UK" },
+  { "id": 5, "name": "Harry Styles",  "bio": "Former One Direction member turned acclaimed solo artist, known for blending classic rock, folk-pop, and glam influences with effortless charisma.", "genre": "Pop / Rock",   "followers": "67.1M", "image": "🌈", "country": "UK" },
+  { "id": 6, "name": "Taylor Swift",  "bio": "Record-breaking singer-songwriter whose journey from country storyteller to global pop phenomenon redefined artist independence and fan connection.", "genre": "Pop / Country","followers": "272M",  "image": "✨", "country": "USA" }
+]

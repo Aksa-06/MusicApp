@@ -1,0 +1,22 @@
+[
+  { "id": 1,  "title": "Blinding Lights",   "artist": "The Weeknd",    "artistId": 1, "album": "After Hours",             "duration": 200, "genre": "R&B / Pop",    "year": 2020, "cover": "🌃", "color": "#1a0030" },
+  { "id": 2,  "title": "Starboy",           "artist": "The Weeknd",    "artistId": 1, "album": "Starboy",                 "duration": 230, "genre": "R&B / Pop",    "year": 2016, "cover": "⭐", "color": "#1a001a" },
+  { "id": 3,  "title": "Save Your Tears",   "artist": "The Weeknd",    "artistId": 1, "album": "After Hours",             "duration": 215, "genre": "R&B / Pop",    "year": 2020, "cover": "😢", "color": "#0d001a" },
+  { "id": 4,  "title": "bad guy",           "artist": "Billie Eilish", "artistId": 2, "album": "When We All Fall Asleep", "duration": 194, "genre": "Alt-Pop",       "year": 2019, "cover": "🖤", "color": "#0a0a0a" },
+  { "id": 5,  "title": "Happier Than Ever", "artist": "Billie Eilish", "artistId": 2, "album": "Happier Than Ever",       "duration": 295, "genre": "Alt-Pop",       "year": 2021, "cover": "🌊", "color": "#001a1a" },
+  { "id": 6,  "title": "Ocean Eyes",        "artist": "Billie Eilish", "artistId": 2, "album": "dont smile at me",        "duration": 198, "genre": "Alt-Pop",       "year": 2016, "cover": "👁️",  "color": "#001030" },
+  { "id": 7,  "title": "God's Plan",        "artist": "Drake",         "artistId": 3, "album": "Scorpion",                "duration": 198, "genre": "Hip-Hop / R&B", "year": 2018, "cover": "🙏", "color": "#1a1000" },
+  { "id": 8,  "title": "Hotline Bling",     "artist": "Drake",         "artistId": 3, "album": "Views",                   "duration": 267, "genre": "Hip-Hop / R&B", "year": 2016, "cover": "📱", "color": "#0a0a1a" },
+  { "id": 9,  "title": "One Dance",         "artist": "Drake",         "artistId": 3, "album": "Views",                   "duration": 173, "genre": "Hip-Hop / R&B", "year": 2016, "cover": "💃", "color": "#001a0a" },
+  { "id": 10, "title": "Levitating",        "artist": "Dua Lipa",      "artistId": 4, "album": "Future Nostalgia",         "duration": 203, "genre": "Pop / Disco",   "year": 2020, "cover": "🚀", "color": "#1a003d" },
+  { "id": 11, "title": "Don't Start Now",   "artist": "Dua Lipa",      "artistId": 4, "album": "Future Nostalgia",         "duration": 183, "genre": "Pop / Disco",   "year": 2019, "cover": "🪩", "color": "#2d001a" },
+  { "id": 12, "title": "Physical",          "artist": "Dua Lipa",      "artistId": 4, "album": "Future Nostalgia",         "duration": 193, "genre": "Pop / Disco",   "year": 2020, "cover": "⚡", "color": "#1a1a00" },
+  { "id": 13, "title": "As It Was",         "artist": "Harry Styles",  "artistId": 5, "album": "Harry's House",            "duration": 167, "genre": "Pop / Rock",    "year": 2022, "cover": "🏠", "color": "#001a3d" },
+  { "id": 14, "title": "Watermelon Sugar",  "artist": "Harry Styles",  "artistId": 5, "album": "Fine Line",                "duration": 174, "genre": "Pop / Rock",    "year": 2019, "cover": "🍉", "color": "#3d001a" },
+  { "id": 15, "title": "Golden",            "artist": "Harry Styles",  "artistId": 5, "album": "Fine Line",                "duration": 208, "genre": "Pop / Rock",    "year": 2019, "cover": "🌟", "color": "#2d1a00" },
+  { "id": 16, "title": "Anti-Hero",         "artist": "Taylor Swift",  "artistId": 6, "album": "Midnights",                "duration": 200, "genre": "Pop / Country", "year": 2022, "cover": "🦹", "color": "#0d0d2e" },
+  { "id": 17, "title": "Shake It Off",      "artist": "Taylor Swift",  "artistId": 6, "album": "1989",                     "duration": 219, "genre": "Pop / Country", "year": 2014, "cover": "🎉", "color": "#1a002d" },
+  { "id": 18, "title": "Cruel Summer",      "artist": "Taylor Swift",  "artistId": 6, "album": "Lover",                    "duration": 178, "genre": "Pop / Country", "year": 2019, "cover": "☀️", "color": "#2d0040" },
+  { "id": 19, "title": "cardigan",          "artist": "Taylor Swift",  "artistId": 6, "album": "folklore",                 "duration": 239, "genre": "Pop / Country", "year": 2020, "cover": "🧥", "color": "#0a1a0a" },
+  { "id": 20, "title": "Midnight Rain",     "artist": "Taylor Swift",  "artistId": 6, "album": "Midnights",                "duration": 174, "genre": "Pop / Country", "year": 2022, "cover": "🌧️", "color": "#0d0d1a" }
+]

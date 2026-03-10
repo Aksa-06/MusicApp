@@ -1,0 +1,62 @@
+.artist-container { padding: 28px; }
+.page-title { color: white; font-family: 'Playfair Display', serif; font-size: 28px; margin-bottom: 24px; }
+
+.artists-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
+}
+.artist-card {
+  background: #151728 !important; border-radius: 16px !important; cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.05) !important; text-align: center;
+  transition: background 0.2s;
+  &:hover { background: #1e2040 !important; }
+  .artist-avatar { font-size: 64px; padding: 20px 0 8px; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.4)); }
+  h3 { margin: 0; color: white; font-size: 16px; font-weight: 700; }
+  .genre-tag { color: #8b5cf6; font-size: 12px; margin: 4px 0; }
+  .followers { color: #64748b; font-size: 12px; }
+}
+
+.back-btn { color: #94a3b8 !important; margin-bottom: 20px; border-radius: 10px !important; background: rgba(255,255,255,0.06) !important; }
+
+.artist-hero {
+  display: flex; gap: 28px; align-items: flex-end; margin-bottom: 32px; flex-wrap: wrap;
+  .hero-avatar { font-size: 100px; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5)); }
+  .hero-info {
+    flex: 1; min-width: 200px;
+    .hero-label { color: #64748b; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin: 0; }
+    h1 { color: white; font-family: 'Playfair Display', serif; font-size: 36px; margin: 4px 0; }
+    .hero-genre { color: #8b5cf6; font-weight: 600; margin: 0 0 6px; }
+    .hero-country { display: flex; align-items: center; gap: 4px; color: #64748b; font-size: 13px; mat-icon { font-size: 15px; } }
+    .hero-bio { color: #94a3b8; font-size: 14px; line-height: 1.6; max-width: 480px; margin: 10px 0 20px; }
+    .hero-actions { display: flex; align-items: center; gap: 16px; }
+    .followers-badge { background: rgba(139,92,246,0.15); color: #a78bfa; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+  }
+}
+
+.artist-tabs { margin-top: 16px; }
+::ng-deep .artist-tabs .mat-mdc-tab { color: #64748b !important; }
+::ng-deep .artist-tabs .mdc-tab--active .mdc-tab__text-label { color: #a78bfa !important; }
+::ng-deep .artist-tabs .mdc-tab-indicator__content--underline { border-color: #8b5cf6 !important; }
+
+.tracks-list { padding: 16px 0; }
+.track-row {
+  display: flex; align-items: center; gap: 14px; padding: 11px 8px;
+  border-radius: 8px; cursor: pointer; transition: background 0.15s;
+  &:hover { background: rgba(255,255,255,0.04); }
+  &.playing { background: rgba(139,92,246,0.1); .t-title { color: #a78bfa; } }
+  .track-num { width: 20px; text-align: right; color: #475569; font-size: 12px; }
+  .track-emoji { font-size: 22px; }
+  .track-info { flex: 1; .t-title { display: block; color: #f1f5f9; font-size: 14px; font-weight: 600; } .t-album { color: #64748b; font-size: 12px; } }
+  .t-dur { color: #64748b; font-size: 12px; }
+}
+
+.albums-mini-grid { display: flex; gap: 16px; flex-wrap: wrap; padding: 16px 0; }
+.album-mini-card {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 16px; background: rgba(255,255,255,0.04); border-radius: 12px;
+  cursor: pointer; min-width: 120px; text-align: center; transition: background 0.2s;
+  &:hover { background: rgba(255,255,255,0.08); }
+  .al-emoji { font-size: 40px; }
+  .al-title { margin: 0; color: #f1f5f9; font-size: 13px; font-weight: 600; }
+  .al-year { margin: 0; color: #64748b; font-size: 11px; }
+}
+.spinner-center { display: flex; justify-content: center; padding: 80px; }

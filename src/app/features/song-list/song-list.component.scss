@@ -1,0 +1,32 @@
+.song-list-container { padding: 28px; }
+
+.page-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 24px; flex-wrap: wrap; gap: 16px;
+}
+.page-title {
+  margin: 0; color: white;
+  font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700;
+}
+.page-sub { margin: 4px 0 0; color: #64748b; font-size: 14px; }
+
+.genre-chips mat-chip-option {
+  background: rgba(255,255,255,0.06) !important; color: #94a3b8 !important;
+  &.mdc-chip--selected { background: linear-gradient(135deg,#8b5cf6,#7c3aed) !important; color: white !important; }
+}
+
+.spinner-wrap {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 80px 0; gap: 16px; color: #64748b;
+}
+
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 16px;
+}
+
+.login-prompt {
+  text-align: center; margin-top: 32px;
+  button { border-radius: 12px !important; }
+}

@@ -1,0 +1,4 @@
+[
+  { "id": "pl1", "name": "Late Night Vibes", "songIds": [1, 3, 4], "color": "#8b5cf6" },
+  { "id": "pl2", "name": "Workout Mix",      "songIds": [2, 6, 10], "color": "#ec4899" }
+]

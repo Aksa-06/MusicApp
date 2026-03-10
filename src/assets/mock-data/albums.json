@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "After Hours",             "artist": "The Weeknd",    "artistId": 1, "year": 2020, "cover": "🌃", "tracks": 14, "genre": "R&B / Pop" },
+  { "id": 2, "title": "Starboy",                 "artist": "The Weeknd",    "artistId": 1, "year": 2016, "cover": "⭐", "tracks": 18, "genre": "R&B / Pop" },
+  { "id": 3, "title": "When We All Fall Asleep", "artist": "Billie Eilish", "artistId": 2, "year": 2019, "cover": "🖤", "tracks": 14, "genre": "Alt-Pop" },
+  { "id": 4, "title": "Happier Than Ever",        "artist": "Billie Eilish", "artistId": 2, "year": 2021, "cover": "🌊", "tracks": 16, "genre": "Alt-Pop" },
+  { "id": 5, "title": "Scorpion",                "artist": "Drake",         "artistId": 3, "year": 2018, "cover": "🙏", "tracks": 25, "genre": "Hip-Hop / R&B" },
+  { "id": 6, "title": "Views",                   "artist": "Drake",         "artistId": 3, "year": 2016, "cover": "📱", "tracks": 20, "genre": "Hip-Hop / R&B" },
+  { "id": 7, "title": "Future Nostalgia",         "artist": "Dua Lipa",      "artistId": 4, "year": 2020, "cover": "🚀", "tracks": 11, "genre": "Pop / Disco" },
+  { "id": 8, "title": "Harry's House",            "artist": "Harry Styles",  "artistId": 5, "year": 2022, "cover": "🏠", "tracks": 13, "genre": "Pop / Rock" },
+  { "id": 9, "title": "Fine Line",               "artist": "Harry Styles",  "artistId": 5, "year": 2019, "cover": "🍉", "tracks": 12, "genre": "Pop / Rock" },
+  { "id": 10,"title": "Midnights",               "artist": "Taylor Swift",  "artistId": 6, "year": 2022, "cover": "🦹", "tracks": 13, "genre": "Pop / Country" },
+  { "id": 11,"title": "Lover",                   "artist": "Taylor Swift",  "artistId": 6, "year": 2019, "cover": "☀️", "tracks": 18, "genre": "Pop / Country" },
+  { "id": 12,"title": "folklore",                "artist": "Taylor Swift",  "artistId": 6, "year": 2020, "cover": "🧥", "tracks": 16, "genre": "Pop / Country" }
+]
